@@ -57,6 +57,6 @@ If a connection fails:
 
 ## Related Documentation
 
-- [[Saved Connections]]
-- [[Database Explorer]]
-- [[Troubleshooting]]
+- [Saved Connections](Saved-Connection)
+- [Database Explorer](Database-Explorer)
+- [Troubleshooting](Troubleshooting)
