@@ -1,9 +1,3 @@
----
-layout: default
-title: Vector Watcher Documentation
-description: Cross-platform desktop monitoring app for Linux, macOS, and Windows.
-image: /screenshots/main-window.png
----
 
 # Vector Watcher
 
@@ -26,47 +20,30 @@ Vector Watcher packages the frontend, Rust/Tauri application, and Python backend
 
 The Python backend runs locally and is started automatically when the Tauri application launches.
 
----
-
-## Screenshots
-
-![Vector Watcher Main Window](screenshots/main-window.png)
-
-![Connection Screen](screenshots/connection-tab.png)
-
-![Database Screen](screenshots/database-tab.png)
-
-![Explorer Screen](screenshots/explorer-tab.png)
-
-![Help Screen](screenshots/help.png)
-
-![About Screen](screenshots/about.png)
-
----
 
 ## Documentation
 
 ### Getting Started
 
-- [Requirements](./Requirements.md)
-- [Development](./Development.md)
-- [Project Structure](./Project-Structure.md)
+- [Requirements](Requirements)
+- [Development](Development)
+- [Project Structure](Project-Structure)
 
 ### Architecture
 
-- [Architecture](./Architecture.md)
-- [Backend Packaging](./Backend-Packaging.md)
-- [Backend Sidecar](./Backend-Sidecar.md)
-- [Cross Platform Builds](./Cross-Platform-Builds.md)
+- [Architecture](Architecture)
+- [Backend Packaging](Backend-Packaging)
+- [Backend Sidecar](Backend-Sidecar)
+- [Cross Platform Builds](Cross-Platform-Builds)
 
 ### Building Releases
 
-- [Linux](./Linux.md)
-- [macOS](./macOS.md)
-- [Windows](./Windows.md)
-- [Release Workflow](./Release-Workflow.md)
-- [Release Checklist](./Release-Checklist.md)
+- [Linux](Linux)
+- [macOS](macOS)
+- [Windows](Windows)
+- [Release Workflow](Release-Workflow)
+- [Release Checklist](Release-Checklist)
 
 ### Help
 
-- [Troubleshooting](./Troubleshooting.md)
+- [Troubleshooting](Troubleshooting)
