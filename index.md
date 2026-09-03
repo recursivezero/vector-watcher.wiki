@@ -47,3 +47,4 @@ The Python backend runs locally and is started automatically when the Tauri appl
 ### Help
 
 - [Troubleshooting](Troubleshooting)
+
